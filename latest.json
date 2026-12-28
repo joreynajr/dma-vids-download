@@ -1,0 +1,12 @@
+{
+ "version": "2.4.0",
+ "notes": "DMA Vids can now update itself, and you can use your own fonts on book covers.",
+ "size": 178227629,
+ "sha512": "d059ee81a7e9b42e5c4cffff39e9448cae37bae7ab5c11f3b959f4d0bf2ef4259be91bc6a96334c72ea9b9391a1bd55fcff770b9e9bd763c7306e699c9a814a9",
+ "parts": [
+  "2.4.0/part-1.bin",
+  "2.4.0/part-2.bin",
+  "2.4.0/part-3.bin",
+  "2.4.0/part-4.bin"
+ ]
+}
